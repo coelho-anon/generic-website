@@ -4,6 +4,10 @@ A simple website created to practice and develop my CSS skills.
 
 **Live demo:** https://generic-website.netlify.app/
 
+## Screenshot
+
+![Generic Website desktop mockup](mockup-desktop-framed.png)
+
 ## About the project
 
 This project is a fictional consulting-company website named **César Consultor**. It was built as a study project to practice front-end development, especially page styling and layout with CSS.
@@ -40,6 +44,7 @@ generic-website/
 ├── js/
 │   ├── bootstrap.min.js
 │   └── jquery.min.js
+├── mockup-desktop-framed.png
 └── index.html
 ```
 
